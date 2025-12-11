@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كيفية نشر موقع إعلانات على Google</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(to right, #4285F4, #34A853, #FBBC05, #EA4335);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            padding: 30px;
+        }
+        
+        .steps-section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-right: 5px solid #4285F4;
+        }
+        
+        .side-section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-right: 5px solid #34A853;
+        }
+        
+        h2 {
+            color: #1a73e8;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        h3 {
+            color: #5f6368;
+            margin: 20px 0 10px;
+        }
+        
+        .step {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            border-right: 4px solid #4285F4;
+            transition: transform 0.3s;
+        }
+        
+        .step:hover {
+            transform: translateY(-5px);
+        }
+        
+        .step-number {
+            display: inline-block;
+            background: #4285F4;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .important-note {
+            background: #fff3cd;
+            border-right: 4px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .checklist {
+            list-style-type: none;
+            margin: 15px 0;
+        }
+        
+        .checklist li {
+            padding: 8px 0;
+            padding-right: 30px;
+            position: relative;
+        }
+        
+        .checklist li:before {
+            content: "✓";
+            position: absolute;
+            right: 0;
+            color: #34A853;
+            font-weight: bold;
+        }
+        
+        .time-estimate {
+            background: #e8f0fe;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            text-align: center;
+        }
+        
+        .google-tools {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .tool {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+        }
+        
+        .tool:hover {
+            background: #f1f8ff;
+            transform: scale(1.03);
+        }
+        
+        .tool-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .tool-name {
+            font-weight: bold;
+            color: #1a73e8;
+        }
+        
+        .code-example {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-family: monospace;
+            overflow-x: auto;
+            direction: ltr;
+        }
+        
+        .action-button {
+            background: #1a73e8;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+            display: inline-block;
+            margin: 10px 5px;
+            text-decoration: none;
+        }
+        
+        .action-button:hover {
+            background: #0d62d9;
+        }
+        
+        footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #5f6368;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        @media (max-width: 900px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+            
+            .google-tools {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .content {
+                padding: 15px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fab fa-google"></i> كيفية نشر موقع إعلانات على Google</h1>
+            <p class="subtitle">دليل عملي خطوة بخطوة لزيادة ظهور موقعك في نتائج البحث</p>
+        </header>
+        
+        <div class="content">
+            <div class="steps-section">
+                <h2><i class="fas fa-map-signs"></i> الخطوات الأساسية</h2>
+                
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>تجهيز الموقع للنشر</h3>
+                    <p>قبل إرسال موقعك إلى Google، تأكد من:</p>
+                    <ul class="checklist">
+                        <li>المحتوى أصلي وذي قيمة للزوار</li>
+                        <li>سرعة تحميل الموقع جيدة</li>
+                        <li>الموقع متوافق مع الجوال (Mobile Friendly)</li>
+                        <li>توجد صفحة "من نحن" و"اتصل بنا"</li>
+                        <li>جميع الروابط تعمل بشكل صحيح</li>
+                    </ul>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>إضافة الموقع إلى Google Search Console</h3>
+                    <p>هذه الخطوة الأهم لتعريف Google بموقعك:</p>
+                    <ol>
+                        <li>اذهب إلى <a href="https://search.google.com/search-console" target="_blank">Google Search Console</a></li>
+                        <li>سجل الدخول بحساب Google الخاص بك</li>
+                        <li>أضف عنوان موقعك (مثال: https://www.example.com)</li>
+                        <li>تحقق من ملكية الموقع (سيشرحون لك عدة طرق)</li>
+                    </ol>
+                    
+                    <div class="code-example">
+&lt;!-- مثال لرمز التحقق عبر وسم HTML --&gt;
+&lt;meta name="google-site-verification" content="رمز_التحقق_الخاص_بك" /&gt;
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>إرسال خريطة الموقع (Sitemap)</h3>
+                    <p>خريطة الموقع تساعد Google في اكتشاف جميع صفحات موقعك:</p>
+                    <ul>
+                        <li>أنشئ ملف sitemap.xml لموقعك (توجد أدوات مجانية لذلك)</li>
+                        <li>أضف ملف sitemap.xml إلى جذر موقعك (مثال: www.example.com/sitemap.xml)</li>
+                        <li>اذهب إلى Search Console → Sitemaps → أضف رابط الخريطة</li>
+                    </ul>
+                    
+                    <div class="important-note">
+                        <strong>ملاحظة:</strong> إذا استخدمت WordPress، يمكنك استخدام إضافة Yoast SEO التي تنشئ خريطة الموقع تلقائياً.
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>تحسين محركات البحث (SEO)</h3>
+                    <p>لزيادة ظهور موقعك في نتائج البحث:</p>
+                    <ul class="checklist">
+                        <li>استخدم كلمات مفتاحية مناسبة (مثل: "إعلانات مبوبة"، "بيع سيارات")</li>
+                        <li>اكتب عناوين جذابة ووصف meta description لكل صفحة</li>
+                        <li>استخدم هيكل عناوين صحيح (H1, H2, H3)</li>
+                        <li>أضف نصوص بديلة (alt text) للصور</li>
+                        <li>احصل على روابط خلفية (backlinks) من مواقع موثوقة</li>
+                    </ul>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h3>التتبع والتحسين</h3>
+                    <p>بعد إضافة الموقع إلى Google، تابع أداءه:</p>
+                    <ul>
+                        <li>تفقد تقارير Search Console بانتظام</li>
+                        <li>تعرف على الكلمات المفتاحية التي تجلب زوار لموقعك</li>
+                        <li>حسّن الصفحات ذات الأداء الضعيف</li>
+                        <li>أضف محتوى جديد بانتظام</li>
+                    </ul>
+                    
+                    <div class="time-estimate">
+                        <strong>الوقت المتوقع للظهور:</strong> من 3 أيام إلى 4 أسابيع حتى يبدأ موقعك في الظهور في نتائج البحث
+                    </div>
+                </div>
+                
+                <a href="https://search.google.com/search-console/about" target="_blank" class="action-button">
+                    <i class="fas fa-external-link-alt"></i> ابدأ مع Google Search Console
+                </a>
+            </div>
+            
+            <div class="side-section">
+                <h2><i class="fas fa-tools"></i> أدوات Google المجانية</h2>
+                
+                <div class="google-tools">
+                    <div class="tool">
+                        <div class="tool-icon" style="color: #4285F4;">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div class="tool-name">Search Console</div>
+                        <p>إدارة ظهور موقعك في بحث Google</p>
+                    </div>
+                    
+                    <div class="tool">
+                        <div class="tool-icon" style="color: #34A853;">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="tool-name">Google Analytics</div>
+                        <p>تحليل حركة الزوار وسلوكهم</p>
+                    </div>
+                    
+                    <div class="tool">
+                        <div class="tool-icon" style="color: #FBBC05;">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <div class="tool-name">PageSpeed Insights</div>
+                        <p>فحص سرعة موقعك وتحسينها</p>
+                    </div>
+                    
+                    <div class="tool">
+                        <div class="tool-icon" style="color: #EA4335;">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="tool-name">Mobile-Friendly Test</div>
+                        <p>فحص توافق موقعك مع الجوال</p>
+                    </div>
+                </div>
+                
+                <h3><i class="fas fa-lightbulb"></i> نصائح مهمة لموقع إعلانات</h3>
+                <ul class="checklist">
+                    <li>أنشئ صفحات منفصلة لكل فئة (سيارات، عقارات، إلخ)</li>
+                    <li>استخدم عناوين وصفحات واضحة</li>
+                    <li>أضف خريطة للموقع (Sitemap)</li>
+                    <li>استخدم بيانات منظمة (Schema Markup)</li>
+                    <li>شارك محتوى جديد على وسائل التواصل</li>
+                </ul>
+                
+                <div class="important-note">
+                    <strong>بيانات منظمة (Schema):</strong> تساعد Google في فهم محتوى موقعك بشكل أفضل وتعزيز ظهوره في النتائج.
+                </div>
+                
+                <h3><i class="fas fa-exclamation-triangle"></i> تجنب هذه الأخطاء</h3>
+                <ul>
+                    <li>محاولة خداع محركات البحث</li>
+                    <li>نسخ محتوى من مواقع أخرى</li>
+                    <li>إهمال تحديث الموقع لفترات طويلة</li>
+                    <li>سرعة تحميل بطيئة جداً</li>
+                    <li>تجاهل تجربة المستخدم على الجوال</li>
+                </ul>
+                
+                <a href="https://developers.google.com/search/docs/beginner/seo-starter-guide" target="_blank" class="action-button">
+                    <i class="fas fa-book"></i> دليل SEO للمبتدئين
+                </a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 دليل نشر مواقع الإعلانات على Google | هذا الدليل لأغراض تعليمية</p>
+            <p>لمزيد من المساعدة: <a href="https://support.google.com/webmasters" target="_blank">مركز مساعدة مشرفي المواقع من Google</a></p>
+        </footer>
+    </div>
+    
+    <script>
+        // إضافة تفاعلية بسيطة للصفحة
+        document.querySelectorAll('.action-button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                if(this.getAttribute('href') === '#') {
+                    e.preventDefault();
+                    alert('في النسخة الحية، هذا الزر سينقلك إلى الأداة المطلوبة');
+                }
+            });
+        });
+        
+        // عرض رسالة تحفيزية
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🔍 نصيحة: لموقع إعلانات ناجح، ركز على تجربة المستخدم وسرعة الموقع!');
+            
+            // إضافة تأثير عند التمرير على الخطوات
+            const steps = document.querySelectorAll('.step');
+            const observerOptions = {
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            steps.forEach(step => {
+                step.style.opacity = '0';
+                step.style.transform = 'translateY(20px)';
+                step.style.transition = 'opacity 0.5s, transform 0.5s';
+                observer.observe(step);
+            });
+        });
+        
+        // زر لإظهار معلومات إضافية
+        function showMoreInfo() {
+            const infoDiv = document.createElement('div');
+            infoDiv.innerHTML = `
+                <div style="background: #e8f5e8; padding: 15px; border-radius: 8px; margin-top: 15px; border-right: 4px solid #34A853;">
+                    <h4><i class="fas fa-info-circle"></i> معلومات إضافية:</h4>
+                    <p>لتعزيز ظهور موقع إعلاناتك على Google، يمكنك أيضاً:</p>
+                    <ul>
+                        <li>إنشاء قناة على YouTube لعرض منتجاتك</li>
+                        <li>استخدام Google My Business إذا كان لديك موقع فعلي</li>
+                        <li>الإعلان عبر Google Ads للحصول على زوار فوريين</li>
+                        <li>كتابة مقالات حول مواضيع متعلقة بمنتجاتك</li>
+                    </ul>
+                </div>
+            `;
+            
+            document.querySelector('.steps-section').appendChild(infoDiv);
+            
+            // إخفاء الزر بعد النقر
+            document.getElementById('moreInfoBtn').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
